@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b14"><meta name="description" content="Thenuk Academy — practical courses in web designing, HTML and Java.">
+<title>Thenuk Academy | Learn. Build. Create.</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="home"><span class="brand-mark">T</span><span>THENUK <b>ACADEMY</b><small>YOUR LEARNING JOURNEY</small></span></a>
+    <div class="side-label">MENU</div>
+    <nav class="side-nav">
+      <button class="nav-link active" data-page="home"><i>⌂</i>Overview</button>
+      <button class="nav-link" data-page="courses"><i>▤</i>All courses</button>
+      <button class="nav-link" data-page="lessons"><i>▷</i>Video lessons</button>
+      <button class="nav-link" data-page="notes"><i>▧</i>PDF notes</button>
+      <button class="nav-link" data-page="register"><i>＋</i>Student registration</button>
+      <button class="nav-link" data-page="login"><i>⇥</i>Student login</button>
+      <button class="nav-link" data-page="contact"><i>✉</i>Contact teacher</button>
+      <button class="nav-link" data-page="admin"><i>⚙</i>Admin panel</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-profile"><div class="avatar">TG</div><div><strong>Thenuk Gamage</strong><small>Course Instructor</small></div></div><span class="version">THENUK ACADEMY · WEB</span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">THENUK ACADEMY <span>/</span> <b id="pageName">Overview</b></div><div class="top-actions"><span class="status-dot"></span><span class="online-label">Learning portal</span><button class="top-avatar" data-page="login">TG</button></div></header>
+    <div class="content" id="content"></div>
+    <footer>© <span id="year"></span> Thenuk Academy. Learn. Build. Create.</footer>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
